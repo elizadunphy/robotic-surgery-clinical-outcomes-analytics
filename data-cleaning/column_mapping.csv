@@ -1,0 +1,65 @@
+source_column_position,source_header,cleaned_header,action,full_stop_count,empty_string_count,missing_after_cleaning,pandas_dtype
+1,code,patient_id,Retained,0,0,0,Int64
+2,sex,sex,Retained,0,0,0,Int64
+3,age,age,Retained,0,0,0,Int64
+4,bmi,bmi_value,Retained,0,0,0,Float64
+5,Hypertension,hypertension,Retained,0,0,0,Int64
+6,Diabetes,diabetes,Retained,0,0,0,Int64
+7,Heart disease,heart_disease,Retained,0,0,0,Int64
+8,Score of ASA,score_of_asa,Retained,0,0,0,Int64
+9,PD diameter,pd_diameter,Retained,0,0,0,Float64
+10,PBD,pbd,Retained,0,0,0,Int64
+11,Preoperative CBD stent,preoperative_cbd_stent,Retained,0,0,0,Int64
+12,Preoperative PTCD,preoperative_ptcd,Retained,0,0,0,Int64
+13,Albumin,albumin,Retained,0,0,0,Float64
+14,Bilirubin,bilirubin,Retained,0,0,0,Float64
+15,Group,surgery_group,Retained,0,0,0,string
+16,Final pathology,final_pathology,Retained,0,0,0,Int64
+17,Preoperative diagnosis-PDAC,preoperative_diagnosis_pdac,Retained,0,0,0,Int64
+18,"Operative time,mins",operative_time_mins,Retained,0,0,0,Int64
+19,"Estimated blood loss,ml",estimated_blood_loss_ml,Retained,0,0,0,Int64
+20,Intraoperative transfusion,intraoperative_transfusion,Retained,0,0,0,Int64
+21,"Tumor size,mm",tumor_size_mm,Retained,0,0,0,Int64
+22,Number of harvested regional lymph nodes,number_of_harvested_regional_lymph_nodes,Retained,0,0,0,Int64
+23,Positive LNs,positive_lns,Retained,0,0,0,Int64
+24,R0 Resection margin status,r0_resection_margin_status,Retained,0,0,0,Int64
+25,Recovery Time(day),recovery_time_day,Retained,0,0,0,Int64
+26,o_censor,o_censor,Retained,0,0,0,Int64
+27,tre,tre,Retained,0,0,0,string
+28,censor4,censor4,Retained,0,0,0,Int64
+29,PBD,,Removed: identical to column 10,0,0,,
+30,PDD,pdd,Retained,0,0,0,Int64
+31,PDA,pda,Retained,0,0,0,Int64
+32,BMI,bmi_binary_code,Retained,0,0,0,Int64
+33,pp,pp,Retained,0,0,0,Int64
+34,EQ-5D utility index baseline,eq_5d_utility_index_baseline,Retained,0,0,0,Float64
+35,EQ-5D utility index 30day,eq_5d_utility_index_30day,Retained,0,0,0,Float64
+36,EQ-5D utility index 90day,eq_5d_utility_index_90day,Retained,1,0,1,Float64
+37,EQ-5D utility index 180day,eq_5d_utility_index_180day,Retained,2,0,2,Float64
+38,Index admission LOS,index_admission_los,Retained,0,0,0,Int64
+39,Preoperative LOS,preoperative_los,Retained,0,0,0,Int64
+40,Postoperative LOS,postoperative_los,Retained,0,0,0,Int64
+41,readmission LOS,readmission_los,Retained,236,0,236,Int64
+42,Overall LOS,overall_los,Retained,0,0,0,Int64
+43,index cost,index_cost,Retained,0,0,0,Float64
+44,preopration cost,preoperative_cost,Retained,0,0,0,Float64
+45,postoperation cost,postoperative_cost,Retained,0,0,0,Float64
+46,readmission cost,readmission_cost,Retained,236,0,236,Float64
+47,total cost,total_cost,Retained,0,0,0,Float64
+48,POPF（B+C),popf_b_c,Retained,0,0,0,Int64
+49,DGE,dge,Retained,0,0,0,Int64
+50,Bile leak,bile_leak,Retained,0,0,0,Int64
+51,GI leak,gi_leak,Retained,0,0,0,Int64
+52,Bleeding,bleeding,Retained,0,0,0,Int64
+53,Surgical site infection,surgical_site_infection,Retained,0,0,0,Int64
+54,Chyle leak,chyle_leak,Retained,0,0,0,Int64
+55,Reoperation,reoperation,Retained,0,0,0,Int64
+56,30_day mortality,mortality_30_day,Retained,0,0,0,Int64
+57,90_day mortality,mortality_90_day,Retained,0,0,0,Int64
+58,Readmission,readmission,Retained,0,0,0,Int64
+59,Intestinal obstruction,intestinal_obstruction,Retained,0,0,0,Int64
+60,Pneumothorax,pneumothorax,Retained,0,0,0,Int64
+61,cci,cci,Retained,0,0,0,Float64
+62,at least 1 event,at_least_1_event,Retained,0,0,0,Int64
+63,30-day morbidity(max grade),morbidity_30_day_max_grade,Retained,0,0,0,Int64
+64,≥IIIA Clavien dindo,clavien_dindo_ge_iiia,Retained,0,0,0,Int64
