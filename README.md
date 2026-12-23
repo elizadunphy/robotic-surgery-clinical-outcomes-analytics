@@ -1,7 +1,8 @@
+# 🤖 Robotic Surgery and Clinical Outcomes Analytics
 
-# 🤖 Robotic Surgery Clinical Outcomes Analytics
+I analysed clinical trial data from 254 patients to compare surgical performance, postoperative recovery and patient safety outcomes between robotic and open pancreatic surgery.
 
-Healthcare data analytics portfolio project focused on surgical performance, clinical outcomes and patient safety using real clinical trial data, Python, SQL Server and Power BI.
+I used Python, SQL Server and Power BI to prepare, validate, analyse and visualise the data.
 
 ---
 
@@ -231,6 +232,8 @@ The analysis is descriptive and does not establish statistical significance, cau
 
 Two surgical group variables differ for eight patient records. Both variables have been retained, with the dashboard and reported findings using the `surgery_group` field.
 
+The original PORTAL trial publication reports eight patients crossing between treatment groups. This may explain the discrepancy between the two surgical group variables.
+
 Although the group counts correspond to the published modified intention-to-treat population, confirmation of the precise variable definitions would be required before undertaking further clinical interpretation.
 
 The analysis does not adjust for patient characteristics, clinical risk factors or potential confounding variables.
@@ -255,11 +258,3 @@ BMJ 2026;394:e319692.
 - [View Research Publication](https://doi.org/10.1136/bmj-2026-319692)
 
 The original clinical trial and dataset are credited to their respective researchers. This repository presents an independent descriptive analysis of the publicly available research data.
-
----
-
-## Project Summary
-
-This project demonstrates the application of Python, SQL Server and Power BI to real healthcare research data through a complete data analytics workflow.
-
-The project combines reproducible data preparation, database development, data quality validation, exploratory analysis and interactive reporting to demonstrate practical technical skills in data analytics and business intelligence within a healthcare research environment.
