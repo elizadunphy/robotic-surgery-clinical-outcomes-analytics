@@ -1,3 +1,7 @@
+## Project Disclaimer
+
+This project is an independent analytical study developed for educational and professional development purposes using research data. The findings are illustrative and are not intended for clinical decision-making, diagnosis or treatment. The project does not imply affiliation with or endorsement by the organisations associated with the source data.
+
 # 🤖 Robotic Surgery and Clinical Outcomes Analytics
 
 I analysed clinical trial data from 254 patients to compare surgical performance, postoperative recovery and patient safety outcomes between robotic and open pancreatic surgery.
